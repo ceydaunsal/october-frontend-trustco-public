@@ -1,0 +1,9 @@
+:root {
+  /* fonts */
+  --fnt-size-s: 16px;
+  --fnt-size-lg: 64px;
+
+  /* colors */
+  --bg-clr-primary: #f2f5f6;
+  --bg-clr-secondary: #043a53;
+}
